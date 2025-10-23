@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small custom utilities */
+.heat-transition {
+  transition: background-color 220ms linear, transform 180ms ease;
+}
+.cell-focus {
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.3);
+}
